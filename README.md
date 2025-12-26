@@ -12,38 +12,3 @@ I like breaking complex problems into clean architectures, experimenting with ne
 ## 🔗 Links
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mallick-aryan/)
 
-
-## 🛠 Skills
-💻 Programming & Scripting
-
-- Python
-- SQL
-- JavaScript
-
-⚙️ Backend & Systems
-
-- FastAPI
-- Django
-- REST APIs
-- Async workflows
--- PostgreSQL
-
-🤖 AI / ML
-
-- Large Language Models (LLMs)
-- RAG pipelines & embeddings
-- Prompt engineering
-- Multi-agent & agentic AI systems
-
-🧩 Automation & Tools
-
-- Workflow automation
-- Git & GitHub
-- Linux
-- Database design
-
-🔌 Hardware / Other
-
-- Raspberry Pi
-- Basic embedded & systems integration
-- UAVs
